@@ -5,7 +5,7 @@ pipeline {
         maven 'M2_HOME'
     }
     environment {
-        IMAGE_NAME = 'YOUR_DH_USER/studentmang-app'
+        IMAGE_NAME = 'dhia0707/studentmang-app'
     }
     stages {
         stage('Checkout') {
